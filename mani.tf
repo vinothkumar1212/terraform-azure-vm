@@ -37,7 +37,7 @@ resource "azurerm_linux_virtual_machine" "vm" {
   name                = "vm-demo"
   resource_group_name = azurerm_resource_group.rg.name
   location            = azurerm_resource_group.rg.location
-  size                = "Standard_A1s"
+  size                = "Standard_D2as_v4"
   admin_username      = "azureuser"
 
   network_interface_ids = [
